@@ -1,0 +1,11 @@
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\bin\Debug\net8.0\Models.deps.json
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\bin\Debug\net8.0\Models.dll
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\bin\Debug\net8.0\Models.pdb
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\Models.AssemblyInfoInputs.cache
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\Models.AssemblyInfo.cs
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\Models.csproj.CoreCompileInputs.cache
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\Models.dll
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\refint\Models.dll
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\Models.pdb
+C:\Users\rg860\source\repos\DoctorAppBackend\Models\obj\Debug\net8.0\ref\Models.dll
